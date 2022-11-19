@@ -28,15 +28,27 @@
 <br>
 
 # 2. 안드로이드 코딩 컨벤션 요약
-## 1. 알아두면 좋은 단축키(윈도우)
-- `Ctrl+Alt+L` -> 코드 정렬
-- `Ctrl+Alt+O` -> 쓸모없는 임포트 제거
-- `/+Ctrl` -> 주석추가 및 해제
-- `Ctrl+P` -> 파라미터 미리보기
-- `Ctrl+(이동하고 싶은 파일)좌클릭` -> 클릭한 파일로 이동
-- `Ctrl+Shift+K` ->GitHub push 단축어
-- `Ctrl+Shift+F` -> 전체 검색
-- `Shift+F6` -> 파일명 및 변수명 변경
+## 1. 알아두면 좋은 단축키
+### 1.1 윈도우
+- `Ctrl + Alt + L` -> 코드 정렬
+- `Ctrl + Alt + O` -> 쓸모없는 임포트 제거
+- `/ + Ctrl` -> 주석추가 및 해제
+- `Ctrl + P` -> 파라미터 미리보기
+- `Ctrl + (이동하고 싶은 파일)좌클릭` -> 클릭한 파일로 이동
+- `Ctrl + Shift + K` ->GitHub push 단축어
+- `Ctrl + Shift + F` -> 전체 검색
+- `Shift + F6` -> 파일명 및 변수명 변경
+
+### 1.2 알아두면 좋은 단축키(맥북)
+- `Option + Command + L` -> 코드 정렬
+- `Ctrl + Option + O` -> 쓸모없는 임포트 제거
+- `/ + Command` -> 주석추가 및 해제
+- `Command + P` -> 파라미터 미리보기
+- `Command + (이동하고 싶은 파일)좌클릭` -> 클릭한 파일로 이동
+- `Shift + Command + K` ->GitHub push 단축어
+- `Shift + Command + F` -> 전체 검색
+- `Fn + Shift + F6` -> 파일명 및 변수명 변경
+
 
 ## 2. 네이밍
 ### 2.1. 레이아웃 View 네이밍 예시
